@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Toko Baju",
+  "description": "Platform e-commerce pakaian modern dengan fitur dashboard, keranjang, chat interaktif, dan unduh invoice PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
